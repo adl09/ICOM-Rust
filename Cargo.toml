@@ -1,0 +1,18 @@
+bin = [
+  { name = "P7E1", path = "exercises/P7/P7E1.rs" },
+  { name = "P7E2", path = "exercises/P7/P7E2.rs" },
+  { name = "P7E3", path = "exercises/P7/P7E3.rs" },
+  { name = "P7E4", path = "exercises/P7/P7E4.rs" },
+  { name = "P7E5", path = "exercises/P7/P7E5.rs" },
+  { name = "P7E6", path = "exercises/P7/P7E6.rs" },
+  { name = "P7E7", path = "exercises/P7/P7E7.rs" },
+  { name = "P7E8", path = "exercises/P7/P7E8.rs" },
+  { name = "P7E9", path = "exercises/P7/P7E9.rs" },
+  { name = "P7E10", path = "exercises/P7/P7E10.rs" },
+]
+[package]
+name = "ICOM"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
